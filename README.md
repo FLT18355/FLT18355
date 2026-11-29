@@ -1,12 +1,12 @@
-<!-- FLT18355 Profile README -- Catppuccin Mocha Theme -->
+<!-- FLT18355 Profile README -- Catppuccin Mocha Theme (Nyaa Edition) -->
 <div align="center">
   
   <!-- 新增的头图 -->
   <img src="assets/assets_header.svg" alt="FLT18355 Header Banner" width="100%" />
-  <h3>目前使用的Banner模仿了Andy8647的风格</h3>
+  <h3>目前使用的Banner模仿了Andy8647的风格喵~</h3>
 
-  <h1>Hello, I'm FLT18355 👋</h1>
-  <h3>A Catppuccin enjoyer 🎨 & Arch Linux tinkerer 🐧</h3>
+  <h1>喵哈喽~ 我是 FLT18355 🐾</h1>
+  <h3>一只沉迷 Catppuccin 🎨 和 折腾 Arch Linux 🐧 的小猫咪</h3>
 
   <!-- 快速链接按钮 (使用 Mocha 基色 #1e1e2e 与高亮色) -->
   <p>
@@ -27,14 +27,14 @@
 
 ---
 
-### 👨‍💻 关于我
+### 🐈 关于这只猫
 
-- 🐧 深度折腾 **Arch Linux**。
-- 🛠️ 喜欢用 **Python** 写实用的 CLI 工具（比如 GitHub 加速与管理工具 [gitx](https://github.com/FLT18355/gitx)）。
-- 🌸 狂热的 **Catppuccin** 主题爱好者，致力于把一切界面都染成 Mocha 色。
-- 🐳 正在折腾各类 AI Agent 与终端工作流（Herdr, OpenCode 等）。
+- 🐧 每天都在疯狂倒腾 **Arch Linux**，毕竟“I use Arch btw”喵~。
+- 🛠️ 喜欢用 **Python** 敲敲打打，写点实用的 CLI 小玩具（比如 GitHub 加速与管理工具 [gitx](https://github.com/FLT18355/gitx)）喵。
+- 🌸 重度 **Catppuccin** 爱好者，致力于把全宇宙的界面都染成 Mocha 紫色！其他颜色统统退散喵！ฅ^•ﻌ•^ฅ
+- 🐳 正在和各类 AI Agent 以及终端工作流（Herdr, OpenCode 等）斗智斗勇喵。
 
-### 🧰 技术栈与工具
+### 🧰 猫咪的武器库 (Tech Stack)
 
 <div align="center">
   <!-- OS & System -->
@@ -60,7 +60,7 @@
 
 ---
 
-### 📊 GitHub 数据看板
+### 📊 铲屎官的 GitHub 数据喵
 
 <div align="center">
   <!-- 左侧：基础 Stats 卡片 -->
@@ -78,5 +78,5 @@
 ---
 
 <div align="center">
-  <i>Stay curious, keep tinkering. 🚀</i>
+  <i>继续好奇，继续折腾，顺便每天都要开心喵~ 🐾 🚀</i>
 </div>
